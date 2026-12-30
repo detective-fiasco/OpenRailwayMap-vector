@@ -319,6 +319,11 @@ tags:
   - { tag: 'railway:signal:snowplow:ref', title: 'Snowplow reference' }
   - { tag: 'railway:signal:snowplow:type', title: 'Snowplow type' }
   - { tag: 'railway:signal:speed_limit', title: 'Speed limit' }
+  - { tag: 'railway:signal:speed_limit:cant_deficiency', title: 'Speed limit cant deficiency' }
+  - { tag: 'railway:signal:speed_limit:cant_deficiency:caption', title: 'Speed limit cant deficiency caption' }
+  - { tag: 'railway:signal:speed_limit:cant_deficiency:deactivated', title: 'Speed limit cant deficiency deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit:cant_deficiency:form', title: 'Speed limit cant deficiency form' }
+  - { tag: 'railway:signal:speed_limit:cant_deficiency:speed', title: 'Speed limit cant deficiency speed' }
   - { tag: 'railway:signal:speed_limit:caption', title: 'Speed limit caption' }
   - { tag: 'railway:signal:speed_limit:deactivated', title: 'Speed limit deactivated', type: boolean }
   - { tag: 'railway:signal:speed_limit:form', title: 'Speed limit form' }
@@ -329,12 +334,19 @@ tags:
   - { tag: 'railway:signal:speed_limit:freight:function', title: 'Speed limit freight function' }
   - { tag: 'railway:signal:speed_limit:freight:ref', title: 'Speed limit freight reference' }
   - { tag: 'railway:signal:speed_limit:freight:speed', title: 'Speed limit freight speed' }
+  - { tag: 'railway:signal:speed_limit:immediate', title: 'Speed limit immediate', type: boolean }
+  - { tag: 'railway:signal:speed_limit:lateral_loading', title: 'Speed limit lateral loading' }
+  - { tag: 'railway:signal:speed_limit:lateral_loading:caption', title: 'Speed limit lateral loading caption' }
+  - { tag: 'railway:signal:speed_limit:lateral_loading:deactivated', title: 'Speed limit lateral loading deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit:lateral_loading:form', title: 'Speed limit lateral loading form' }
+  - { tag: 'railway:signal:speed_limit:lateral_loading:speed', title: 'Speed limit lateral loading speed' }
   - { tag: 'railway:signal:speed_limit:main', title: 'Speed limit main' }
   - { tag: 'railway:signal:speed_limit:main:caption', title: 'Speed limit main caption' }
   - { tag: 'railway:signal:speed_limit:main:deactivated', title: 'Speed limit main deactivated', type: boolean }
   - { tag: 'railway:signal:speed_limit:main:form', title: 'Speed limit main form' }
   - { tag: 'railway:signal:speed_limit:main:function', title: 'Speed limit main function' }
   - { tag: 'railway:signal:speed_limit:main:ref', title: 'Speed limit main reference' }
+  - { tag: 'railway:signal:speed_limit:main:speed', title: 'Speed limit main speed' }
   - { tag: 'railway:signal:speed_limit:marker', title: 'Speed limit marker' }
   - { tag: 'railway:signal:speed_limit:marker:caption', title: 'Speed limit marker caption' }
   - { tag: 'railway:signal:speed_limit:marker:deactivated', title: 'Speed limit marker deactivated', type: boolean }
@@ -343,6 +355,11 @@ tags:
   - { tag: 'railway:signal:speed_limit:marker:ref', title: 'Speed limit marker reference' }
   - { tag: 'railway:signal:speed_limit:pointing', title: 'Speed limit pointing' }
   - { tag: 'railway:signal:speed_limit:ref', title: 'Speed limit reference' }
+  - { tag: 'railway:signal:speed_limit:special', title: 'Speed limit special' }
+  - { tag: 'railway:signal:speed_limit:special:caption', title: 'Speed limit special caption' }
+  - { tag: 'railway:signal:speed_limit:special:deactivated', title: 'Speed limit special deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit:special:form', title: 'Speed limit special form' }
+  - { tag: 'railway:signal:speed_limit:special:speed', title: 'Speed limit special speed' }
   - { tag: 'railway:signal:speed_limit:speed', title: 'Speed limit speed', type: array }
   - { tag: 'railway:signal:speed_limit:states', title: 'Speed limit states', type: array }
   - { tag: 'railway:signal:speed_limit:switch', title: 'Speed limit switch' }
@@ -358,6 +375,11 @@ tags:
   - { tag: 'railway:signal:speed_limit:switchable:ref', title: 'Speed limit switchable reference' }
   - { tag: 'railway:signal:speed_limit:switchable:speed', title: 'Speed limit switchable speed' }
   - { tag: 'railway:signal:speed_limit:switchable:states', title: 'Speed limit switchable states', type: array }
+  - { tag: 'railway:signal:speed_limit:tilting', title: 'Speed limit tilting' }
+  - { tag: 'railway:signal:speed_limit:tilting:caption', title: 'Speed limit tilting caption' }
+  - { tag: 'railway:signal:speed_limit:tilting:deactivated', title: 'Speed limit tilting deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit:tilting:form', title: 'Speed limit tilting form' }
+  - { tag: 'railway:signal:speed_limit:tilting:speed', title: 'Speed limit tilting speed' }
   - { tag: 'railway:signal:speed_limit:transition', title: 'Speed limit transition' }
   - { tag: 'railway:signal:speed_limit:transition:caption', title: 'Speed limit transition caption' }
   - { tag: 'railway:signal:speed_limit:transition:deactivated', title: 'Speed limit transition deactivated', type: boolean }
@@ -366,6 +388,11 @@ tags:
   - { tag: 'railway:signal:speed_limit:turn_direction', title: 'Speed limit diverging direction', type: array }
   - { tag: 'railway:signal:speed_limit:type', title: 'Speed limit type' }
   - { tag: 'railway:signal:speed_limit_distant', title: 'Speed limit distant' }
+  - { tag: 'railway:signal:speed_limit_distant:cant_deficiency', title: 'Speed limit distant cant deficiency' }
+  - { tag: 'railway:signal:speed_limit_distant:cant_deficiency:caption', title: 'Speed limit distant cant deficiency caption' }
+  - { tag: 'railway:signal:speed_limit_distant:cant_deficiency:deactivated', title: 'Speed limit distant cant deficiency deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:cant_deficiency:form', title: 'Speed limit distant cant deficiency form' }
+  - { tag: 'railway:signal:speed_limit_distant:cant_deficiency:speed', title: 'Speed limit distant cant deficiency speed' }
   - { tag: 'railway:signal:speed_limit_distant:caption', title: 'Speed limit distant caption' }
   - { tag: 'railway:signal:speed_limit_distant:deactivated', title: 'Speed limit distant deactivated', type: boolean }
   - { tag: 'railway:signal:speed_limit_distant:distance', title: 'Speed limit distant distance' }
@@ -388,6 +415,16 @@ tags:
   - { tag: 'railway:signal:speed_limit_distant:freight:form', title: 'Speed limit distant freight form' }
   - { tag: 'railway:signal:speed_limit_distant:freight:ref', title: 'Speed limit distant freight reference' }
   - { tag: 'railway:signal:speed_limit_distant:freight:speed', title: 'Speed limit distant freight speed' }
+  - { tag: 'railway:signal:speed_limit_distant:lateral_loading', title: 'Speed limit distant lateral loading' }
+  - { tag: 'railway:signal:speed_limit_distant:lateral_loading:caption', title: 'Speed limit distant lateral loading caption' }
+  - { tag: 'railway:signal:speed_limit_distant:lateral_loading:deactivated', title: 'Speed limit distant lateral loading deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:lateral_loading:form', title: 'Speed limit distant lateral loading form' }
+  - { tag: 'railway:signal:speed_limit_distant:lateral_loading:speed', title: 'Speed limit distant lateral loading speed' }
+  - { tag: 'railway:signal:speed_limit_distant:main', title: 'Speed limit distant main' }
+  - { tag: 'railway:signal:speed_limit_distant:main:caption', title: 'Speed limit distant main caption' }
+  - { tag: 'railway:signal:speed_limit_distant:main:deactivated', title: 'Speed limit distant main deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:main:form', title: 'Speed limit distant main form' }
+  - { tag: 'railway:signal:speed_limit_distant:main:speed', title: 'Speed limit distant main speed' }
   - { tag: 'railway:signal:speed_limit_distant:mobile', title: 'Speed limit distant mobile', type: boolean }
   - { tag: 'railway:signal:speed_limit_distant:railcar', title: 'Speed limit distant railcar' }
   - { tag: 'railway:signal:speed_limit_distant:railcar:caption', title: 'Speed limit distant railcar caption' }
@@ -400,6 +437,11 @@ tags:
   - { tag: 'railway:signal:speed_limit_distant:restriction:form', title: 'Speed limit distant restriction form' }
   - { tag: 'railway:signal:speed_limit_distant:restriction:ref', title: 'Speed limit distant restriction reference' }
   - { tag: 'railway:signal:speed_limit_distant:shortened', title: 'Speed limit distant shortened', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:special', title: 'Speed limit distant special' }
+  - { tag: 'railway:signal:speed_limit_distant:special:caption', title: 'Speed limit distant special caption' }
+  - { tag: 'railway:signal:speed_limit_distant:special:deactivated', title: 'Speed limit distant special deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:special:form', title: 'Speed limit distant special form' }
+  - { tag: 'railway:signal:speed_limit_distant:special:speed', title: 'Speed limit distant special speed' }
   - { tag: 'railway:signal:speed_limit_distant:speed', title: 'Speed limit distant speed', type: array }
   - { tag: 'railway:signal:speed_limit_distant:switchable', title: 'Speed limit distant switchable' }
   - { tag: 'railway:signal:speed_limit_distant:switchable:caption', title: 'Speed limit distant switchable caption' }
@@ -408,6 +450,12 @@ tags:
   - { tag: 'railway:signal:speed_limit_distant:switchable:ref', title: 'Speed limit distant switchable reference' }
   - { tag: 'railway:signal:speed_limit_distant:switchable:speed', title: 'Speed limit distant switchable speed' }
   - { tag: 'railway:signal:speed_limit_distant:switchable:states', title: 'Speed limit distant switchable states', type: array }
+  - { tag: 'railway:signal:speed_limit_distant:tilting', title: 'Speed limit distant tilting' }
+  - { tag: 'railway:signal:speed_limit_distant:tilting:caption', title: 'Speed limit distant tilting caption' }
+  - { tag: 'railway:signal:speed_limit_distant:tilting:deactivated', title: 'Speed limit distant tilting deactivated', type: boolean }
+  - { tag: 'railway:signal:speed_limit_distant:tilting:form', title: 'Speed limit distant tilting form' }
+  - { tag: 'railway:signal:speed_limit_distant:tilting:speed', title: 'Speed limit distant tilting speed' }
+  - { tag: 'railway:signal:speed_limit_distant:turn_direction', title: 'Speed limit distant diverging direction', type: array }
   - { tag: 'railway:signal:speed_limit_distant:type', title: 'Speed limit distant type' }
   - { tag: 'railway:signal:station', title: 'Station' }
   - { tag: 'railway:signal:station:caption', title: 'Station caption' }
@@ -577,8 +625,8 @@ types:
   - { type: distant, category: distant }
   - { type: train_protection, category: train_protection, subtypes: [main, system_change] }
   - { type: main_repeated, category: distant }
-  - { type: speed_limit, category: speed, subtypes: [main, marker, transition, switch, switchable, freight] }
-  - { type: speed_limit_distant, category: speed, subtypes: [fixed, switchable, fast, railcar, freight] }
+  - { type: speed_limit, category: speed, subtypes: [main, cant_deficiency, special, lateral_loading, tilting, marker, transition, switch, switchable, freight] }
+  - { type: speed_limit_distant, category: speed, subtypes: [main, cant_deficiency, special, lateral_loading, tilting, fixed, switchable, fast, railcar, freight] }
   - { type: minor, category: other }
   - { type: minor_distant, category: other }
   - { type: passing, category: other }
@@ -3817,16 +3865,15 @@ features:
   # TODO route signal for departure (green number) below main/combined signal
   # TODO route signal (white letter) below main/combined signal
 
-  # speed_limit and speed_limit_distant signs
-  # TODO handle two speed limits on one sign, speed switch (black || with white dots)
-
+  # Speed limit signs (legacy tagging)
   - description: Rychlostník NS
     country: CZ
     icon:
       - match: 'railway:signal:speed_limit:speed'
         cases:
           - { exact: 'none', value: 'cz/rychlostnik/NS/end' }
-          - { regex: '^[1-9][05]|1[0-5][05]|160$', value: 'cz/rychlostnik/NS/{}', example: 'cz/rychlostnik/NS/{80}' }
+          - { regex: '^[1-9][05]$', value: 'cz/rychlostnik/NS/{}', example: 'cz/rychlostnik/NS/{80}' }
+          - { regex: '^(1[0-5][05]|160)$', value: 'cz/rychlostnik/NS/{}', example: 'cz/rychlostnik/NS/{120}' }
         default: 'cz/rychlostnik/NS/unknown'
       - match: 'railway:signal:speed_limit:type'
         cases:
@@ -3874,7 +3921,8 @@ features:
       - match: 'railway:signal:speed_limit_distant:speed'
         cases:
           - { exact: 'none', value: 'cz/predvestnik/NS/end' }
-          - { regex: '^[1-9]0|1[0-6]0$', value: 'cz/predvestnik/NS/{}', example: 'cz/predvestnik/NS/{80}' }
+          - { regex: '^[1-9]0$', value: 'cz/predvestnik/NS/{}', example: 'cz/predvestnik/NS/{80}' }
+          - { regex: '^1[0-6]0$', value: 'cz/predvestnik/NS/{}', example: 'cz/predvestnik/NS/{120}' }
         default: 'cz/predvestnik/NS/unknown'
       - match: 'railway:signal:speed_limit_distant:shortened'
         cases:
@@ -4340,6 +4388,328 @@ features:
     tags:
       - { tag: 'railway:signal:whistle', value: 'CZ-D1:konec_pracovniho_mista' }
       - { tag: 'railway:signal:whistle:form', value: 'sign' }
+
+  - description: Rychlostník N
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:main:speed'
+        cases:
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/N/{}', example: 'cz/rychlostnik/N/{80}' }
+        default: 'cz/rychlostnik/N/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:main', value: 'CZ-D1:rychlostnik_n' }
+      - { tag: 'railway:signal:speed_limit:main:form', value: 'sign' }
+
+  - description: Horní rychlostník N
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:cant_deficiency:speed'
+        cases:
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/N/{}', example: 'cz/rychlostnik/N/{110}' }
+        default: 'cz/rychlostnik/N/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+      - default: 'cz/rychlostnik/marker/horni_rychlostnik_n'
+        position: center
+        # This allows us to reuse icons under a different signal name (the marker is an empty icon)
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:cant_deficiency', value: 'CZ-D1:horni_rychlostnik_n' }
+      - { tag: 'railway:signal:speed_limit:cant_deficiency:form', value: 'sign' }
+
+  - description: Rychlostník N s pruhy
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:cant_deficiency:speed'
+        cases:
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/N_s_pruhy/{}', example: 'cz/rychlostnik/N_s_pruhy/{80}' }
+        default: 'cz/rychlostnik/N_s_pruhy/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:cant_deficiency', value: 'CZ-D1:rychlostnik_n_s_pruhy' }
+      - { tag: 'railway:signal:speed_limit:cant_deficiency:form', value: 'sign' }
+
+  - description: Rychlostník R
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:special:speed'
+        cases:
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/N/{}', example: 'cz/rychlostnik/N/{80}' }
+        default: 'cz/rychlostnik/N/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+      - default: 'cz/rychlostnik/marker/rychlostnik_r'
+        position: top
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:special', value: 'CZ-D1:rychlostnik_r' }
+      - { tag: 'railway:signal:speed_limit:special:form', value: 'sign' }
+
+  - description: Rychlostník 3
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:lateral_loading:speed'
+        cases:
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/3/{}', example: 'cz/rychlostnik/3/{80}' }
+        default: 'cz/rychlostnik/3/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:lateral_loading', value: 'CZ-D1:rychlostnik_3' }
+      - { tag: 'railway:signal:speed_limit:lateral_loading:form', value: 'sign' }
+
+  - description: Rychlostník NS
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit:tilting:speed'
+        cases:
+          - { exact: 'none', value: 'cz/rychlostnik/NS/end' }
+          - { regex: '^([1-9][05])$', value: 'cz/rychlostnik/NS/{}', example: 'cz/rychlostnik/NS/{80}' }
+          - { regex: '^(1[0-5][05]|160)$', value: 'cz/rychlostnik/NS/{}', example: 'cz/rychlostnik/NS/{120}' }
+        default: 'cz/rychlostnik/NS/unknown'
+      - match: 'railway:signal:speed_limit:immediate'
+        cases:
+          - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
+        position: top
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
+      - { tag: 'railway:signal:speed_limit:tilting', value: 'CZ-D1:rychlostnik_ns' }
+      - { tag: 'railway:signal:speed_limit:tilting:form', value: 'sign' }
+
+  - description: Předvěstník N
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit_distant:main:speed'
+        cases:
+          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/N/{}', example: 'cz/predvestnik/N/{80}' }
+        default: 'cz/predvestnik/N/unknown'
+      - match: 'railway:signal:speed_limit_distant:shortened'
+        cases:
+          - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
+        position: top
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
+      - { tag: 'railway:signal:speed_limit_distant:main', value: 'CZ-D1:predvestnik_n' }
+      - { tag: 'railway:signal:speed_limit_distant:main:form', value: 'sign' }
+
+  - description: Horní předvěstník N
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit_distant:cant_deficiency:speed'
+        cases:
+          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/N/{}', example: 'cz/predvestnik/N/{110}' }
+        default: 'cz/predvestnik/N/unknown'
+      - match: 'railway:signal:speed_limit_distant:shortened'
+        cases:
+          - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
+        position: top
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+      - default: 'cz/rychlostnik/marker/horni_rychlostnik_n'
+        position: center
+        # This allows us to reuse icons under a different signal name (the marker is an empty icon)
+    tags:
+      - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
+      - { tag: 'railway:signal:speed_limit_distant:cant_deficiency', value: 'CZ-D1:horni_predvestnik_n' }
+      - { tag: 'railway:signal:speed_limit_distant:cant_deficiency:form', value: 'sign' }
+
+  - description: Předvěstník R
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit_distant:special:speed'
+        cases:
+          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/N/{}', example: 'cz/predvestnik/N/{80}' }
+        default: 'cz/predvestnik/N/unknown'
+      - match: 'railway:signal:speed_limit_distant:shortened'
+        cases:
+          - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
+        position: top
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+      - default: 'cz/rychlostnik/marker/rychlostnik_r'
+        position: top
+    tags:
+      - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
+      - { tag: 'railway:signal:speed_limit_distant:special', value: 'CZ-D1:predvestnik_r' }
+      - { tag: 'railway:signal:speed_limit_distant:special:form', value: 'sign' }
+
+  - description: Předvěstník 3
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit_distant:lateral_loading:speed'
+        cases:
+          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/3/{}', example: 'cz/predvestnik/3/{80}' }
+        default: 'cz/predvestnik/3/unknown'
+      - match: 'railway:signal:speed_limit_distant:shortened'
+        cases:
+          - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
+        position: top
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
+      - { tag: 'railway:signal:speed_limit_distant:lateral_loading', value: 'CZ-D1:predvestnik_3' }
+      - { tag: 'railway:signal:speed_limit_distant:lateral_loading:form', value: 'sign' }
+
+  - description: Předvěstník NS
+    country: CZ
+    icon:
+      - match: 'railway:signal:speed_limit_distant:tilting:speed'
+        cases:
+          - { exact: 'none', value: 'cz/predvestnik/NS/end' }
+          - { regex: '^([1-9]0)$', value: 'cz/predvestnik/NS/{}', example: 'cz/predvestnik/NS/{80}' }
+          - { regex: '^(1[0-6]0)$', value: 'cz/predvestnik/NS/{}', example: 'cz/predvestnik/NS/{120}' }
+        default: 'cz/predvestnik/NS/unknown'
+      - match: 'railway:signal:speed_limit_distant:shortened'
+        cases:
+          - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
+        position: top
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'left', value: 'cz/turn_direction/left' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'right', value: 'cz/turn_direction/right' }
+        position: bottom
+      - match: 'railway:signal:speed_limit_distant:turn_direction'
+        cases:
+          - { exact: 'through', value: 'cz/turn_direction/through' }
+        position: bottom
+    tags:
+      - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
+      - { tag: 'railway:signal:speed_limit_distant:tilting', value: 'CZ-D1:predvestnik_ns' }
+      - { tag: 'railway:signal:speed_limit_distant:tilting:form', value: 'sign' }
 
   - description: Přepněte VZ na kmitočet 50 Hz
     country: CZ
