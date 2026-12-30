@@ -4440,7 +4440,7 @@ features:
         cases:
           - { exact: 'through', value: 'cz/turn_direction/through' }
         position: bottom
-      - default: 'cz/rychlostnik/marker/horni_rychlostnik_n'
+      - default: 'cz/rychlostnik/horni_rychlostnik_n'
         position: center
         # This allows us to reuse icons under a different signal name (the marker is an empty icon)
     tags:
@@ -4481,8 +4481,8 @@ features:
     icon:
       - match: 'railway:signal:speed_limit:special:speed'
         cases:
-          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/N/{}', example: 'cz/rychlostnik/N/{80}' }
-        default: 'cz/rychlostnik/N/unknown'
+          - { regex: '^([1-9][05]|1[0-5][05]|160)$', value: 'cz/rychlostnik/R/{}', example: 'cz/rychlostnik/R/{80}' }
+        default: 'cz/rychlostnik/R/unknown'
       - match: 'railway:signal:speed_limit:immediate'
         cases:
           - { value: 'cz/rychlostnik/immediate', description: 's tabulkou lokomotivy' }
@@ -4499,8 +4499,6 @@ features:
         cases:
           - { exact: 'through', value: 'cz/turn_direction/through' }
         position: bottom
-      - default: 'cz/rychlostnik/marker/rychlostnik_r'
-        position: top
     tags:
       - { tag: 'railway:signal:speed_limit', value: 'CZ-D1:rychlostnik' }
       - { tag: 'railway:signal:speed_limit:special', value: 'CZ-D1:rychlostnik_r' }
@@ -4615,7 +4613,7 @@ features:
         cases:
           - { exact: 'through', value: 'cz/turn_direction/through' }
         position: bottom
-      - default: 'cz/rychlostnik/marker/horni_rychlostnik_n'
+      - default: 'cz/rychlostnik/horni_rychlostnik_n'
         position: center
         # This allows us to reuse icons under a different signal name (the marker is an empty icon)
     tags:
@@ -4628,8 +4626,8 @@ features:
     icon:
       - match: 'railway:signal:speed_limit_distant:special:speed'
         cases:
-          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/N/{}', example: 'cz/predvestnik/N/{80}' }
-        default: 'cz/predvestnik/N/unknown'
+          - { regex: '^([1-9]0|1[0-6]0)$', value: 'cz/predvestnik/R/{}', example: 'cz/predvestnik/R/{80}' }
+        default: 'cz/predvestnik/R/unknown'
       - match: 'railway:signal:speed_limit_distant:shortened'
         cases:
           - { value: 'cz/shortened', description: 'zkrácená vzdálenost' }
@@ -4646,8 +4644,6 @@ features:
         cases:
           - { exact: 'through', value: 'cz/turn_direction/through' }
         position: bottom
-      - default: 'cz/rychlostnik/marker/rychlostnik_r'
-        position: top
     tags:
       - { tag: 'railway:signal:speed_limit_distant', value: 'CZ-D1:predvestnik' }
       - { tag: 'railway:signal:speed_limit_distant:special', value: 'CZ-D1:predvestnik_r' }
