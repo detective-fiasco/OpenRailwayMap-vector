@@ -3879,6 +3879,9 @@ features:
         cases:
           - { exact: 'immediate', value: 'cz/rychlostnik/immediate' }
         position: top
+      - default: 'cz/rychlostnik/legacy'
+        position: center
+        # This allows us to reuse icons for legacy tagging (the marker is an empty icon)
     tags:
       - { tag: 'railway:signal:speed_limit', any: [ 'CZ-D1:rychlostnik_ns' ] }
       - { tag: 'railway:signal:speed_limit:form', value: 'sign' }
@@ -3894,6 +3897,9 @@ features:
         cases:
           - { exact: 'immediate', value: 'cz/rychlostnik/immediate' }
         position: top
+      - default: 'cz/rychlostnik/legacy'
+        position: center
+        # This allows us to reuse icons for legacy tagging (the marker is an empty icon)
     tags:
       # Default for Cs-D1 speed_limit signals, differentiation of types sometimes possible using shape
       # Note that in some older (at least per recent usage) Cs-D1 tagging, this might mistakenly include the 5 sign on main signals
@@ -3911,6 +3917,9 @@ features:
         cases:
           - { exact: 'immediate', value: 'cz/rychlostnik/immediate' }
         position: top
+      - default: 'cz/rychlostnik/legacy'
+        position: center
+        # This allows us to reuse icons for legacy tagging (the marker is an empty icon)
     tags:
       - { tag: 'railway:signal:speed_limit', any: [ 'CZ-D1:rychlostnik_n_s_pruhy' ] }
       - { tag: 'railway:signal:speed_limit:form', value: 'sign' }
@@ -3928,6 +3937,9 @@ features:
         cases:
           - { value: 'cz/shortened', description: 'shortened' }
         position: top
+      - default: 'cz/rychlostnik/legacy'
+        position: center
+        # This allows us to reuse icons for legacy tagging (the marker is an empty icon)
     tags:
       - { tag: 'railway:signal:speed_limit_distant', any: [ 'CZ-D1:predvestnik_ns' ] }
       - { tag: 'railway:signal:speed_limit_distant:form', value: 'sign' }
@@ -3943,6 +3955,9 @@ features:
         cases:
           - { value: 'cz/shortened', description: 'shortened' }
         position: top
+      - default: 'cz/rychlostnik/legacy'
+        position: center
+        # This allows us to reuse icons for legacy tagging (the marker is an empty icon)
     tags:
       # Default for Cs-D1 speed_limit_distant signals, differentiation of types sometimes possible using shape
       - { tag: 'railway:signal:speed_limit_distant', any: [ 'CZ', 'CZ-D1:predvestnik', 'CZ-D1:predvestnik_n', 'CZ-D1:horni_predvestnik_n', 'Cs-D1' ] }
