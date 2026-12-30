@@ -4759,14 +4759,22 @@ features:
 
   - description: Stoupání tratě
     country: CZ
-    icon: [ default: 'cz/sklonovnik/stoupani_trate' ]
+    icon:
+      - match: 'railway:signal:slope:incline'
+        cases:
+          - { regex: '^(2\.5|5|[1-5][05]|60)\s*‰?$', value: 'cz/sklonovnik/stoupani_trate/{}', example: 'cz/sklonovnik/stoupani_trate/{10}' }
+        default: 'cz/sklonovnik/stoupani_trate/unknown'
     tags:
       - { tag: 'railway:signal:slope', value: 'CZ-D1:stoupani_trate' }
       - { tag: 'railway:signal:slope:form', value: 'sign' }
 
   - description: Klesání tratě
     country: CZ
-    icon: [ default: 'cz/sklonovnik/klesani_trate' ]
+    icon:
+      - match: 'railway:signal:slope:incline'
+        cases:
+          - { regex: '^\-\s*(2\.5|5|[1-5][05]|60)\s*‰?$', value: 'cz/sklonovnik/klesani_trate/{}', example: 'cz/sklonovnik/klesani_trate/{10}' }
+        default: 'cz/sklonovnik/klesani_trate/unknown'
     tags:
       - { tag: 'railway:signal:slope', value: 'CZ-D1:klesani_trate' }
       - { tag: 'railway:signal:slope:form', value: 'sign' }
