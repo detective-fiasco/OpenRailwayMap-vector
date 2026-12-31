@@ -197,6 +197,12 @@ tags:
   - { tag: 'railway:signal:rack:deactivated', title: 'Rack deactivated', type: boolean }
   - { tag: 'railway:signal:rack:form', title: 'Rack form' }
   - { tag: 'railway:signal:radio', title: 'Radio' }
+  - { tag: 'railway:signal:radio:backup', title: 'Radio backup' }
+  - { tag: 'railway:signal:radio:backup:caption', title: 'Radio backup caption' }
+  - { tag: 'railway:signal:radio:backup:deactivated', title: 'Radio backup deactivated', type: boolean }
+  - { tag: 'railway:signal:radio:backup:form', title: 'Radio backup form' }
+  - { tag: 'railway:signal:radio:backup:frequency', title: 'Radio backup frequency' }
+  - { tag: 'railway:signal:radio:backup:shape', title: 'Radio backup shape' }
   - { tag: 'railway:signal:radio:caption', title: 'Radio caption' }
   - { tag: 'railway:signal:radio:channel', title: 'Radio channel' }
   - { tag: 'railway:signal:radio:channel:caption', title: 'Radio channel caption' }
@@ -213,6 +219,7 @@ tags:
   - { tag: 'railway:signal:radio:mode:form', title: 'Radio mode form' }
   - { tag: 'railway:signal:radio:mode:ref', title: 'Radio mode reference' }
   - { tag: 'railway:signal:radio:mode:type', title: 'Radio mode type' }
+  - { tag: 'railway:signal:radio:shape', title: 'Radio shape' }
   - { tag: 'railway:signal:regime', title: 'Signal regime' }
   - { tag: 'railway:signal:resetting_switch', title: 'Resetting switch' }
   - { tag: 'railway:signal:resetting_switch:caption', title: 'Resetting switch caption' }
@@ -632,7 +639,7 @@ types:
   - { type: passing, category: other }
   - { type: shunting, category: shunting }
   - { type: shunting_route, category: shunting }
-  - { type: radio, category: radio, subtypes: [channel, mode] }
+  - { type: radio, category: radio, subtypes: [channel, mode, backup] }
   - { type: stop, category: station, subtypes: [any, conventional, suburban, regional, highspeed, accessibility] }
   - { type: stop_distant, category: station }
   - { type: stop_demand, category: other }
@@ -4785,6 +4792,67 @@ features:
     tags:
       - { tag: 'railway:signal:slope', value: 'CZ-D1:rovina' }
       - { tag: 'railway:signal:slope:form', value: 'sign' }
+
+  - description: Přepněte kanálovou skupinu
+    country: CZ
+    icon:
+      - match: 'railway:signal:radio:shape'
+        cases:
+          - { exact: 'rectangle_vertical', value: 'cz/radio/prepnete_kanalovou_skupinu/vertical' }
+        default: 'cz/radio/prepnete_kanalovou_skupinu/horizontal'
+    tags:
+      - { tag: 'railway:signal:radio', value: 'CZ-D1:prepnete_kanalovou_skupinu' }
+      - { tag: 'railway:signal:radio:form', value: 'sign' }
+
+  - description: Konec analogové traťové rádiové sítě
+    country: CZ
+    icon:
+      - match: 'railway:signal:radio:shape'
+        cases:
+          - { exact: 'rectangle_vertical', value: 'cz/radio/konec_analogove_tratove_radiove_site/vertical' }
+        default: 'cz/radio/konec_analogove_tratove_radiove_site/horizontal'
+    tags:
+      - { tag: 'railway:signal:radio', value: 'CZ-D1:konec_analogove_tratove_radiove_site' }
+      - { tag: 'railway:signal:radio:form', value: 'sign' }
+
+  - description: Připravte rádiové zařízení GSM-R k registraci
+    country: CZ
+    icon: [ default: 'cz/radio/pripravte_radiove_zarizeni_gsm-r_k_registraci' ]
+    tags:
+      - { tag: 'railway:signal:radio', value: 'CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci' }
+      - { tag: 'railway:signal:radio:form', value: 'sign' }
+
+  # TODO: This should be harmonized!
+  - description: Začátek traťové rádiové sítě GSM-R
+    country: CZ
+    icon: [ default: 'cz/radio/zacatek_tratove_radiove_site_gsm-r' ]
+    tags:
+      - { tag: 'railway:signal:radio', value: 'ETCS:gsm-r_network_border' }
+      - { tag: 'railway:signal:radio:caption', value: 'CZ' }
+      - { tag: 'railway:signal:radio:form', value: 'sign' }
+
+  - description: Konec traťové rádiové sítě GSM-R
+    country: CZ
+    icon: [ default: 'cz/radio/konec_tratove_radiove_site_gsm-r' ]
+    tags:
+      - { tag: 'railway:signal:radio', value: 'CZ-D1:konec_tratove_radiove_site_gsm-r' }
+      - { tag: 'railway:signal:radio:form', value: 'sign' }
+
+    # Note: this needs to be after the definition of all the basis signs (including the ETCS harmonized)
+  - description: Přepněte kanálovou skupinu (náhradní)
+    country: CZ
+    icon:
+      - match: 'railway:signal:radio:backup:shape'
+        cases:
+          - { exact: 'rectangle_vertical', value: 'cz/radio/prepnete_kanalovou_skupinu/vertical' }
+        default: 'cz/radio/prepnete_kanalovou_skupinu/horizontal'
+      - default: 'cz/radio/backup'
+        position: center
+        # This allows us to reuse icons for backup radio signs (the marker is an empty icon)
+    tags:
+      - { tag: 'railway:signal:radio', any: [ 'CZ-D1:prepnete_kanalovou_skupinu', 'ETCS:gsm-r_network_border', 'CZ-D1:pripravte_radiove_zarizeni_gsm-r_k_registraci' ] }
+      - { tag: 'railway:signal:radio:backup', value: 'CZ-D1:prepnete_kanalovou_skupinu' }
+      - { tag: 'railway:signal:radio:backup:form', value: 'sign' }
 
   - description: Připravte se k vypnutí proudu
     country: CZ
